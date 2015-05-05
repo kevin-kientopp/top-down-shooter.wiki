@@ -1,0 +1,8 @@
+- http://rubyinstaller.org/
+- http://rubykoans.com/
+- https://github.com/jlnr/gosu/wiki/Ruby-Tutorial
+- https://www.libgosu.org/
+- http://spritedatabase.net/file/10439
+- https://github.com/diemer/RubyMotionSublimeCompletions
+- https://github.com/CraigWilliams/BeautifyRuby
+- https://github.com/SublimeText/CTags
