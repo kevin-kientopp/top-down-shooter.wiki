@@ -6,3 +6,4 @@
 - https://github.com/diemer/RubyMotionSublimeCompletions
 - https://github.com/CraigWilliams/BeautifyRuby
 - https://github.com/SublimeText/CTags
+- https://www.chromium.org/developers/sublime-text
