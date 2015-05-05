@@ -5,7 +5,7 @@ Questions
       centered on the player
 - do we want the levels to be randomly generated or fixed?
 
-      maybe start with a single level with with waves of enemies
+      maybe start with a single level with waves of enemies
 - do we want obstacles that the player cannot move over, such as boulders?
 
       yes, but it should all be destructible
