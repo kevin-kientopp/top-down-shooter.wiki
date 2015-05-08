@@ -8,3 +8,4 @@
 - https://github.com/SublimeText/CTags
 - https://www.chromium.org/developers/sublime-text
 - http://thunderboltlabs.com/blog/2013/11/19/efficiency-with-sublime-text-and-ruby/
+- http://guides.rubygems.org/what-is-a-gem/
