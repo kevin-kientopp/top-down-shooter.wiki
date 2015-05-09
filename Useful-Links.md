@@ -10,6 +10,7 @@
 - http://thunderboltlabs.com/blog/2013/11/19/efficiency-with-sublime-text-and-ruby/
 - http://guides.rubygems.org/what-is-a-gem/
 - http://rake.rubyforge.org/classes/Rake/TestTask.html
+- https://github.com/bbatsov/ruby-style-guide
 
 Sprite Database:
 - [Debris](http://spritedatabase.net/file/5458)
