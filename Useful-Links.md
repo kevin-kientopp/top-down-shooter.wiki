@@ -1,3 +1,4 @@
+- [Plugin for gimp to turn layers into spritesheet](http://registry.gimp.org/node/25129)
 - http://rubyinstaller.org/
 - http://rubykoans.com/
 - https://github.com/jlnr/gosu/wiki/Ruby-Tutorial
