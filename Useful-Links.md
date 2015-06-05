@@ -11,6 +11,7 @@
 - http://guides.rubygems.org/what-is-a-gem/
 - http://rake.rubyforge.org/classes/Rake/TestTask.html
 - https://github.com/bbatsov/ruby-style-guide
+- https://github.com/mbj/mutant - mutation testing
 
 Sprite Database:
 - [Debris](http://spritedatabase.net/file/5458)
